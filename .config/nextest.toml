@@ -1,0 +1,13 @@
+[profile.default]
+fail-fast = false
+retries = 0
+slow-timeout = { period = "60s", terminate-after = 2 }
+
+[profile.ci]
+fail-fast = false
+retries = 1
+slow-timeout = { period = "120s", terminate-after = 2 }
+
+[profile.serial]
+fail-fast = false
+test-threads = 1

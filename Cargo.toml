@@ -1,6 +1,25 @@
 [package]
 name = "replicant"
-version = "0.1.0"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[workspace]
+resolver = "3"
+members = [
+  ".",
+  "crates/core/*",
+  "crates/execution/*",
+  "crates/data/*",
+  "crates/platform/*",
+  "crates/tooling/*",
+  "crates/bindings/*",
+  "crates/apps/*",
+]
+
+[workspace.package]
+version = "0.0.1"
 edition = "2024"
+license = "Apache-2.0"
 
 [dependencies]

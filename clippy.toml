@@ -1,0 +1,9 @@
+disallowed-types = [
+  "std::sync::Mutex",
+  "std::sync::RwLock",
+  "std::sync::Condvar",
+  "std::sync::mpsc::Sender",
+  "std::sync::mpsc::Receiver",
+  "std::time::SystemTime",
+  #"std::cell::UnsafeCell" <- after 'replicant-data-plane' has been stablized
+]
